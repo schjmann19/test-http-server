@@ -5,19 +5,21 @@
 #include <iostream>
 #include <string>
 
+using namespace std;
+
 // base64 encoding table:
-static const std::string base64_chars =
+static const string base64_chars =
     "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
     "abcdefghijklmnopqrstuvwxyz"
     "0123456789+/";
 
-std::string base64_encode(const std::string &in) {
-    std::string out;
+string base64_encode(const string &in) {
+    string out;
     int val = 0, valb = -6;
 
     for (unsigned char c : in) {
         val = (val << 8) + c;
-        valb += 8;
+        valb += 8;                                                  /* Cipipi is pretty cool */
 
         while (valb >= 0) {
             out.push_back(base64_chars[(val >> valb) & 0x3F]);
@@ -34,22 +36,23 @@ std::string base64_encode(const std::string &in) {
     return out;
 }
 
-int main(int argc, char *argv[]) {
-    std::string username, password;
+int main(int argc, char *argv[]) 
+{
+    string username, password;
 
     if (argc == 3) {
         username = argv[1];
         password = argv[2];
     } else { // so many double ":" smh 
-        std::cout << "enter username: ";
-        std::getline(std::cin, username);
-        std::cout << "enter password: ";
-        std::getline(std::cin, password);
+        cout << "enter username: ";
+        getline(cin, username);
+        cout << "enter password: ";
+        getline(cin, password);
     }
 
-    std::string combo = username + ":" + password;
-    std::string encoded = base64_encode(combo);
+    string combo = username + ":" + password;
+    string encoded = base64_encode(combo);
 
-    std::cout << "Basic " << encoded << std::endl;
+    cout << "Basic " << encoded << endl;
     return 0;
 }

@@ -5,9 +5,6 @@
 THIS SERVER IS NOT TO BE USED IN PUBLIC SETTINGS, MUCH LESS IN PRODUCTION.
 ESTE SERVIDOR NO DEBE SER USADO PUBLICAMENTE, MUCHO MENOS EN PRODUCCION.
 
-Credits:
-Jimena Neumann - schjmann19@gmail.com
-Alina Kravetska - alikrv@protonmail.com
 */
 
 
