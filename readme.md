@@ -1,8 +1,8 @@
 hello world                     (linea 57 para español)
 
--- quick and dirty http server and base64 credentials encoder in C++ and Ada (standard: C++17) --
+# -- quick and dirty http server and base64 credentials encoder in C++ (standard: C++17) --
 
-THIS SERVER IS NOT TO BE USED IN PUBLIC SETTINGS, MUCH LESS IN PRODUCTION.
+### THIS SERVER IS NOT TO BE USED IN PUBLIC SETTINGS, MUCH LESS IN PRODUCTION.
 
 PORT: the default port is 8000. It is hardcoded as "const int PORT = 8000;" in server.cpp.
 AUTH: so is ADMIN_AUTH (as "const std::string ADMIN_AUTH = "Basic dXNlcjoxMjM0"; // -> user:1234 base64" in server.cpp) as user:1234. [1*]
@@ -25,7 +25,7 @@ run the server:
     If you do it, it should end up looking like [http://<yourIPV4>:8000/]
     
 2) compilation:
-  using g++ or gnat, linux:
+  using g++, linux:
     $ g++ -std=c++17 -o server.bin server.cpp 
     $ g++ -std=c++17 -o b64pwd.bin b64pwd.cpp 
     
@@ -51,7 +51,7 @@ b64pwd:
 
 hola mundo
 
--- servidor http y codificador de credenciales en base64 en C++ y Ada (standard: C++17) --
+-- servidor http y codificador de credenciales en base64 en C++ (standard: C++17) --
 
 ESTE SERVIDOR NO DEBE SER USADO PUBLICAMENTE, MUCHO MENOS EN PRODUCCION.
 
@@ -76,7 +76,7 @@ ejecutar el servidor:
     Si lo haces, deberia verse asi: [http://<tuIPV4>:8000/]
     
 2) compilar:
-  usando g++ o gnat, linux:
+  usando g++, linux:
     $ g++ -std=c++17 -o server.bin server.cpp 
     $ g++ -std=c++17 -o b64pwd.bin b64pwd.cpp
     
