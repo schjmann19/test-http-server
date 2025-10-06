@@ -10,6 +10,7 @@ To change these, you need change in the source and recompile.
 
 To change the credentials (format: username:password) you must encode them in base64 first, you can use b64pwd to do this. [1*]
 
+### yes, the password is safely stored in the source code :)
 
 1) usage:
 run the server:
